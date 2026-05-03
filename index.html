@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <h2 class="logo">Portfolio</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <img src="image/s.jpeg" class="profile-pic">
+    <h1>Hi, I'm Wanmei Y Phom</h1>
+    <p>BSC Student • Aspiring Backend Developer</p>
+    <a href="#projects" class="btn">View Projects</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <p>
+      I build scalable backend systems and web applications using modern technologies.
+      I enjoy solving real-world problems and creating efficient, structured solutions.
+    </p>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section alt">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill"><i class="fab fa-js"></i> JavaScript</div>
+    <div class="skill"><i class="fab fa-react"></i> React</div>
+    <div class="skill"><i class="fab fa-node-js"></i> Node.js</div>
+    <div class="skill"><i class="fas fa-database"></i> MySQL</div>
+    <div class="skill"><i class="fab fa-python"></i> Python</div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Bus Booking App</h3>
+      <p>Mobile app with seat selection and booking system.</p>
+    </div>
+
+    <div class="card">
+      <h3>Todo App</h3>
+      <p>Task manager built using React.</p>
+    </div>
+
+    <div class="card">
+      <h3>User Card</h3>
+      <p>Reusable component using props.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section alt">
+  <h2>Get in Touch</h2>
+
+  <div class="contact-box">
+    <div class="contact-info">
+      <h3>Contact Info</h3>
+      <p><i class="fas fa-envelope"></i> Wanmei@gmail.com</p>
+      <p><i class="fas fa-phone"></i> +91 7325932983</p>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="tel" maxlength="10"
+        oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+        placeholder="Phone Number" required>
+
+      <input type="email" placeholder="Email" required>
+
+      <textarea rows="5" placeholder="Message"></textarea>
+
+      <button>Submit</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Wanmei Y Phom</p>
+</footer>
+
+</body>
+</html>
